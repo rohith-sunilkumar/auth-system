@@ -1,0 +1,38 @@
+{
+  "name": "secure-jwt-auth-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Production-ready Secure JWT Authentication with Node.js, Express, MySQL, and Sequelize ORM",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "jwt",
+    "auth",
+    "express",
+    "mysql",
+    "sequelize",
+    "security",
+    "token-rotation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "compression": "^1.7.4",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.10.1",
+    "sequelize": "^6.37.3",
+    "uuid": "^10.0.0"
+  }
+}
